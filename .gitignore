@@ -1,0 +1,17 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+src/logs/app.log
+
+# IDE and editor files
+.vscode/
+
+# Exported data
+export/
