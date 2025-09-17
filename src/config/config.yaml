@@ -1,0 +1,7 @@
+BASE_URL: "https://docs.astral.sh/ruff/rules/"
+SLEEP_BETWEEN_REQUESTS: 0.4
+SECTION_TITLES:
+  - "What it does"
+  - "Why is this bad?"
+  - "Example"
+  - "References"
